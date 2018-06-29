@@ -1,0 +1,3 @@
+[sqlite3](https://www.sqlite.org/index.html) is a small, reliable, portable, widely-used SQL implementation written in C.  Inevitably, there are multiple packages offering to provide access to sqlite3 from [Node](https://nodejs.org/en/). Node attracts great developer enthusiasm, not always accompanied by an equivalent degree of experience and judgment. 
+
+Node is a single-threaded Javascript engine with an event loop driven by I/O (file/socket/etc.) events. 
